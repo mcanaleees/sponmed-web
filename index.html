@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPONMED · Insumos de laboratorio y servicio técnico de equipos de patología</title>
+<meta name="description" content="SPONMED (Spondylus Ingeniería Biomédica y Suministros Médicos S.A.C.) – Insumos y reactivos para histotecnia y anatomía patológica, y servicio técnico de equipos de laboratorio en todo el Perú.">
+<meta property="og:title" content="SPONMED · Soluciones médicas integrales">
+<meta property="og:description" content="Insumos y reactivos para histotecnia y anatomía patológica, y servicio técnico de equipos de laboratorio en todo el Perú.">
+<meta property="og:image" content="logo-s-256.png">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#063B8E; --navy-2:#04296A; --blue:#0A84E8; --ink:#0F1B33; --muted:#51607A;
+    --line:#E3EAF5; --soft:#F4F7FC; --white:#fff; --wa:#1FAF5B;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Montserrat',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand img{height:38px;width:auto}
+  .word{font-weight:800;font-size:24px;letter-spacing:.5px;line-height:1}
+  .word .a{color:var(--navy)} .word .b{color:var(--blue)}
+  nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
+  nav a{color:var(--muted)} nav a:hover{color:var(--navy)}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--navy);color:#fff;box-shadow:0 6px 18px rgba(6,59,142,.25)}
+  .btn-primary:hover{background:var(--navy-2)}
+  .btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(31,175,91,.25)}
+  .btn-ghost{border:2px solid var(--navy);color:var(--navy)}
+  .menu-toggle{display:none;background:none;border:0;padding:8px;cursor:pointer}
+
+  /* hero */
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 55%,#021A45 100%);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-60px;width:560px;height:560px;background:url(logo-s.png) center/contain no-repeat;opacity:.08;pointer-events:none}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;padding-top:88px;padding-bottom:96px;position:relative;z-index:1}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#9CC9FF;margin-bottom:18px}
+  .hero h1{font-size:clamp(32px,4.6vw,52px);line-height:1.1;margin:0 0 20px;font-weight:800}
+  .hero h1 span{color:#5DB2FF}
+  .hero p{font-size:18px;color:#D6E4FA;max-width:560px;margin:0 0 32px}
+  .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .hero .btn-ghost{border-color:#fff;color:#fff}
+  .hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:28px}
+  .hero-card h3{margin:0 0 14px;font-size:16px;letter-spacing:1px;text-transform:uppercase;color:#9CC9FF}
+  .hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .hero-card li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+  .hero-card svg{flex-shrink:0;margin-top:2px}
+
+  /* sections */
+  section{padding:88px 0}
+  .head{max-width:680px;margin-bottom:44px}
+  .head .eyebrow{color:var(--blue)}
+  .head h2{font-size:clamp(26px,3.2vw,36px);line-height:1.2;margin:0 0 14px;color:var(--navy);font-weight:800}
+  .head p{color:var(--muted);margin:0;font-size:17px}
+
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .pillar{border:1px solid var(--line);border-radius:18px;padding:30px;background:#fff;transition:box-shadow .2s,transform .2s}
+  .pillar:hover{box-shadow:0 14px 36px rgba(6,59,142,.10);transform:translateY(-3px)}
+  .ico{width:52px;height:52px;border-radius:14px;background:#E8F1FD;display:grid;place-items:center;margin-bottom:18px}
+  .pillar h3{margin:0 0 10px;font-size:19px;color:var(--navy)}
+  .pillar p{margin:0;color:var(--muted);font-size:15.5px}
+
+  .soft{background:var(--soft)}
+  .grid-prod{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .prod{background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line)}
+  .prod .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+  .prod h4{margin:0 0 6px;font-size:16.5px;color:var(--ink)}
+  .prod p{margin:0;font-size:14px;color:var(--muted)}
+  .note{margin-top:22px;font-size:14.5px;color:var(--muted)}
+  .note a{color:var(--navy);font-weight:700;border-bottom:2px solid #BFD8F7}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .checks{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+  .checks li b{color:var(--navy)}
+  .equip{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;color:var(--navy)}
+  .panel{background:linear-gradient(160deg,#EEF5FF,#fff);border:1px solid var(--line);border-radius:22px;padding:34px}
+  .panel h3{margin:0 0 18px;color:var(--navy);font-size:18px}
+
+  .why{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .why div{padding:6px 0}
+  .why .n{font-size:34px;font-weight:800;color:var(--blue);line-height:1}
+  .why h4{margin:12px 0 6px;color:var(--navy);font-size:17px}
+  .why p{margin:0;color:var(--muted);font-size:14.5px}
+
+  .sectors{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+
+  /* contacto */
+  .contact{background:var(--navy);color:#fff}
+  .contact .head h2{color:#fff} .contact .head p{color:#C9DAF5} .contact .head .eyebrow{color:#9CC9FF}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .ccard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:26px}
+  .ccard h4{margin:0 0 6px;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#9CC9FF}
+  .ccard a,.ccard span{font-size:18px;font-weight:700;word-break:break-word}
+  .ccard small{display:block;margin-top:6px;color:#C9DAF5;font-size:14px}
+  .contact .ctas{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+
+  footer{background:#021A45;color:#9DB2D6;font-size:14px;padding:30px 0}
+  footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  footer b{color:#fff}
+
+  .wa-float{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+
+  @media (max-width:960px){
+    .hero .wrap,.split{grid-template-columns:1fr}
+    .pillars,.cards{grid-template-columns:1fr}
+    .grid-prod,.why{grid-template-columns:repeat(2,1fr)}
+    nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line)}
+    nav.open{display:block}
+    nav ul{flex-direction:column;gap:0;padding:8px 24px 18px}
+    nav li a{display:block;padding:12px 0}
+    .menu-toggle{display:block}
+    .bar .btn-primary{display:none}
+    section{padding:64px 0}
+  }
+  @media (max-width:520px){
+    .grid-prod,.why{grid-template-columns:1fr}
+    .word{font-size:21px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a href="#inicio" class="brand" aria-label="SPONMED inicio">
+      <img src="logo-s-256.png" alt="">
+      <span class="word"><span class="a">SPON</span><span class="b">MED</span></span>
+    </a>
+    <nav id="menu">
+      <ul>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#servicio">Servicio técnico</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary" href="#contacto">Solicitar cotización</a>
+    <button class="menu-toggle" aria-label="Abrir menú" onclick="document.getElementById('menu').classList.toggle('open')">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#063B8E" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Soluciones médicas integrales</span>
+      <h1>Insumos y servicio técnico para <span>anatomía patológica</span> y laboratorio clínico</h1>
+      <p>Abastecemos a hospitales, clínicas y laboratorios del Perú con reactivos e insumos de histotecnia, y mantenemos operativos sus equipos con ingenieros especializados.</p>
+      <div class="ctas">
+        <a class="btn btn-wa" href="https://wa.me/51937359062?text=Hola%20SPONMED%2C%20quisiera%20una%20cotizaci%C3%B3n" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>
+          Escríbenos por WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#productos">Ver productos</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Qué ofrecemos</h3>
+      <ul>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5DB2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Reactivos e insumos para histotecnia</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5DB2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Mantenimiento preventivo y correctivo de equipos</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5DB2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Instalación, calibración y capacitación</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5DB2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Atención a entidades públicas y privadas</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5DB2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Despachos a Lima y provincias</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Nosotros</span>
+      <h2>Ingeniería biomédica al servicio del diagnóstico</h2>
+      <p>SPONMED nace en Lima de la mano de ingenieros con años de experiencia en la distribución de insumos y en el soporte técnico de equipos de laboratorio y anatomía patológica. Conocemos el día a día del laboratorio y por eso respondemos rápido, con productos confiables y técnicos que entienden sus equipos.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#063B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 15h10"/></svg></div>
+        <h3>Insumos y reactivos</h3>
+        <p>Alcoholes, parafina, colorantes, medios de montaje y material para el proceso histológico completo.</p>
+      </div>
+      <div class="pillar">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#063B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4Z"/></svg></div>
+        <h3>Servicio técnico</h3>
+        <p>Mantenimiento preventivo y correctivo, calibración, instalación y capacitación a usuarios y técnicos, con informe de cada servicio.</p>
+      </div>
+      <div class="pillar">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#063B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6M10 10h4"/></svg></div>
+        <h3>Sector público y privado</h3>
+        <p>Atendemos requerimientos de hospitales, clínicas y laboratorios, con la documentación que piden los procesos de compra del Estado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos" class="soft">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Productos</span>
+      <h2>Todo lo que su laboratorio de patología necesita</h2>
+      <p>Insumos para cada etapa: fijación, procesamiento, inclusión, coloración y montaje.</p>
+    </div>
+    <div class="grid-prod">
+      <div class="prod"><span class="tag">Alcoholes</span><h4>Alcohol etílico</h4><p>Rectificado 96° G.L. y diluciones para deshidratación. Presentaciones de 1 L y bidón de 20 L.</p></div>
+      <div class="prod"><span class="tag">Inclusión</span><h4>Parafina histológica</h4><p>Parafina en pellets para inclusión de tejidos.</p></div>
+      <div class="prod"><span class="tag">Coloración</span><h4>Hematoxilina y eosina</h4><p>Colorantes para la tinción de rutina H&amp;E.</p></div>
+      <div class="prod"><span class="tag">Citología</span><h4>Papanicolaou</h4><p>Orange G y EA-50 para citología ginecológica y no ginecológica.</p></div>
+      <div class="prod"><span class="tag">Montaje</span><h4>Bálsamo de Canadá</h4><p>Medio de montaje para preparaciones permanentes.</p></div>
+      <div class="prod"><span class="tag">Microscopía</span><h4>Aceite de inmersión</h4><p>Para objetivos de inmersión, presentación de 1 L.</p></div>
+      <div class="prod"><span class="tag">Reactivos</span><h4>Agua destilada</h4><p>Para preparación de soluciones y lavados.</p></div>
+      <div class="prod"><span class="tag">Material</span><h4>Material de histotecnia</h4><p>Cassettes, láminas, laminillas, cuchillas de micrótomo y más.</p></div>
+    </div>
+    <p class="note">¿Busca un producto que no está en la lista? <a href="#contacto">Consúltenos</a>: lo conseguimos.</p>
+  </div>
+</section>
+
+<!-- SERVICIO TÉCNICO -->
+<section id="servicio">
+  <div class="wrap split">
+    <div>
+      <div class="head" style="margin-bottom:28px">
+        <span class="eyebrow">Servicio técnico</span>
+        <h2>Sus equipos operativos, sin paradas largas</h2>
+        <p>Ingenieros con experiencia en equipos de anatomía patológica y laboratorio de las principales marcas del mercado, en Lima y provincias.</p>
+      </div>
+      <ul class="checks">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Mantenimiento preventivo</b> programado, con informe técnico por equipo.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Mantenimiento correctivo</b>: diagnóstico y reparación.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Instalación y calibración</b> de equipos nuevos.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Capacitación</b> a nivel usuario y técnico.</span></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Equipos que atendemos</h3>
+      <div class="equip">
+        <span class="chip">Procesadores de tejidos</span>
+        <span class="chip">Micrótomos</span>
+        <span class="chip">Centrales de inclusión</span>
+        <span class="chip">Coloreadores automáticos</span>
+        <span class="chip">Mesas de macroscopía</span>
+        <span class="chip">Baños de flotación</span>
+        <span class="chip">Planchas calientes</span>
+        <span class="chip">Estufas</span>
+        <span class="chip">Microscopios</span>
+        <span class="chip">Centrífugas</span>
+        <span class="chip">Ultracongeladoras</span>
+        <span class="chip">Impresoras de cassettes y láminas</span>
+        <span class="chip">Escáneres de láminas</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUÉ -->
+<section class="soft">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Por qué SPONMED</span>
+      <h2>Un proveedor que entiende su laboratorio</h2>
+    </div>
+    <div class="why">
+      <div><div class="n">01</div><h4>Experiencia técnica</h4><p>Ingenieros que han instalado y mantenido equipos de patología en todo el país.</p></div>
+      <div><div class="n">02</div><h4>Respuesta rápida</h4><p>Cotizaciones ágiles y atención directa por WhatsApp y correo.</p></div>
+      <div><div class="n">03</div><h4>Documentación en regla</h4><p>Fichas técnicas, hojas de seguridad, declaraciones juradas y autorización para la venta de alcohol.</p></div>
+      <div><div class="n">04</div><h4>Logística propia</h4><p>Almacén y transporte propios para despachar a tiempo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="contact">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Contacto</span>
+      <h2>Solicite su cotización</h2>
+      <p>Escríbanos con el requerimiento o los términos de referencia y le respondemos a la brevedad.</p>
+    </div>
+    <div class="cards">
+      <div class="ccard"><h4>WhatsApp / Teléfono</h4><a href="https://wa.me/51937359062" target="_blank" rel="noopener">+51 937 359 062</a><small>Lunes a sábado</small></div>
+      <div class="ccard"><h4>Ventas y cotizaciones</h4><a href="mailto:ventas@sponmed.com">ventas@sponmed.com</a><small>Insumos y reactivos</small></div>
+      <div class="ccard"><h4>Servicio técnico</h4><a href="mailto:servicio@sponmed.com">servicio@sponmed.com</a><small>Mantenimiento y reparación de equipos</small></div>
+    </div>
+    <div class="ctas">
+      <a class="btn btn-wa" href="https://wa.me/51937359062?text=Hola%20SPONMED%2C%20quisiera%20una%20cotizaci%C3%B3n" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      <a class="btn btn-ghost" style="border-color:#fff;color:#fff" href="mailto:ventas@sponmed.com?subject=Solicitud%20de%20cotizaci%C3%B3n">Enviar correo</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>SPONDYLUS INGENIERÍA BIOMÉDICA Y SUMINISTROS MÉDICOS S.A.C.</b><br>RUC 20615699447 · Lima, Perú</div>
+    <div>© <span id="y">2026</span> SPONMED · Soluciones médicas integrales</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/51937359062" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>
+</a>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  document.querySelectorAll('#menu a').forEach(function (a) { a.addEventListener('click', function () { document.getElementById('menu').classList.remove('open'); }); });
+</script>
+</body>
+</html>
