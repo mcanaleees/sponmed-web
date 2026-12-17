@@ -93,6 +93,7 @@
   .prod.pic{padding:0;overflow:hidden;display:flex;flex-direction:column}
   .prod.pic img{width:100%;aspect-ratio:16/10;object-fit:cover}
   .prod.pic .txt{padding:18px 22px 22px}
+  .prod.more.wide{grid-column:span 2}
   .prod.more{background:var(--navy);border-color:var(--navy);display:flex;flex-direction:column;justify-content:center}
   .prod.more h4{color:#fff} .prod.more p{color:#C9DAF5} .prod.more .tag{color:#9CC9FF}
   .prod.more a{color:#fff;font-weight:700;border-bottom:2px solid #5DB2FF}
@@ -163,7 +164,7 @@
   }
   @media (max-width:520px){
     .grid-prod,.why{grid-template-columns:1fr}
-    .prod.feat{grid-column:auto;grid-row:auto}
+    .prod.feat,.prod.more.wide{grid-column:auto;grid-row:auto}
     .word{font-size:26px}
     .brand img{height:42px}
   }
@@ -272,10 +273,13 @@
       <div class="prod pic"><img src="card-parafina.jpg" alt="PARAFIX, parafina histológica premium SPONMED" loading="lazy"><div class="txt"><span class="tag">Inclusión · Marca SPONMED</span><h4>PARAFIX · Parafina histológica</h4><p>Parafina premium en pellets, punto de fusión 56–58 °C. Bolsa de 1 kg.</p></div></div>
       <div class="prod"><span class="tag">Coloración</span><h4>Hematoxilina y eosina</h4><p>Colorantes para la tinción de rutina H&amp;E.</p></div>
       <div class="prod"><span class="tag">Citología</span><h4>Papanicolaou</h4><p>Orange G y EA-50 para citología ginecológica y no ginecológica.</p></div>
+      <div class="prod pic"><img src="card-bandeja.jpg" alt="Bandeja porta láminas" loading="lazy"><div class="txt"><span class="tag">Material</span><h4>Bandeja porta láminas</h4><p>Para el secado y transporte ordenado de 20 láminas portaobjetos.</p></div></div>
+      <div class="prod pic"><img src="card-congelacion.jpg" alt="Medio de congelación para criostato" loading="lazy"><div class="txt"><span class="tag">Criostato</span><h4>Medio de congelación de tejidos</h4><p>Medio tipo OCT para cortes por congelación en criostato. Frasco de 118 mL.</p></div></div>
+      <div class="prod pic"><img src="card-contenedores.jpg" alt="Contenedores para residuos punzocortantes" loading="lazy"><div class="txt"><span class="tag">Bioseguridad</span><h4>Contenedores punzocortantes</h4><p>Recipientes para residuos punzocortantes y biocontaminados, en varias capacidades.</p></div></div>
       <div class="prod"><span class="tag">Montaje</span><h4>Bálsamo de Canadá</h4><p>Medio de montaje para preparaciones permanentes.</p></div>
       <div class="prod"><span class="tag">Microscopía</span><h4>Aceite de inmersión</h4><p>Para objetivos de inmersión, presentación de 1 L.</p></div>
       <div class="prod"><span class="tag">Reactivos</span><h4>Agua destilada</h4><p>Para preparación de soluciones y lavados.</p></div>
-      <div class="prod more"><span class="tag">Catálogo</span><h4>Y más productos</h4><p>Esta es solo una muestra. <a href="#contacto">Consúltenos</a> por más productos y presentaciones.</p></div>
+      <div class="prod more wide"><span class="tag">Catálogo</span><h4>Y más productos</h4><p>Esta es solo una muestra. <a href="#contacto">Consúltenos</a> por más productos y presentaciones.</p></div>
     </div>
   </div>
 </section>
