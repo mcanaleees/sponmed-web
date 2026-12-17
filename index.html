@@ -83,6 +83,16 @@
   .head h2{font-size:clamp(26px,3.2vw,36px);line-height:1.2;margin:0 0 14px;color:var(--navy);font-weight:800}
   .head p{color:var(--muted);margin:0;font-size:17px}
 
+  .hero-visual{display:flex;justify-content:center;align-items:flex-end}
+  .hero-visual img{max-height:460px;width:auto;filter:drop-shadow(0 24px 30px rgba(0,0,0,.35))}
+  .hero .wrap{padding-bottom:72px}
+  .prod.feat{grid-column:span 2;grid-row:span 2;padding:0;overflow:hidden;display:flex;flex-direction:column}
+  .prod.feat img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .prod.feat .txt{padding:22px}
+  .prod.feat h4{font-size:19px}
+  .prod.more{background:var(--navy);border-color:var(--navy);display:flex;flex-direction:column;justify-content:center}
+  .prod.more h4{color:#fff} .prod.more p{color:#C9DAF5} .prod.more .tag{color:#9CC9FF}
+  .prod.more a{color:#fff;font-weight:700;border-bottom:2px solid #5DB2FF}
   .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
   .pillar{border:1px solid var(--line);border-radius:18px;padding:30px;background:#fff;transition:box-shadow .2s,transform .2s}
   .pillar:hover{box-shadow:0 14px 36px rgba(6,59,142,.10);transform:translateY(-3px)}
@@ -134,6 +144,7 @@
 
   @media (max-width:960px){
     .hero .wrap,.split{grid-template-columns:1fr}
+    .hero-visual img{max-height:320px}
     .pillars,.cards{grid-template-columns:1fr}
     .grid-prod,.why{grid-template-columns:repeat(2,1fr)}
     nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line)}
@@ -149,6 +160,7 @@
   }
   @media (max-width:520px){
     .grid-prod,.why{grid-template-columns:1fr}
+    .prod.feat{grid-column:auto;grid-row:auto}
     .word{font-size:26px}
     .brand img{height:42px}
   }
@@ -209,15 +221,8 @@
         <a class="btn btn-ghost" href="#productos">Ver productos</a>
       </div>
     </div>
-    <div class="hero-card">
-      <h3>Qué ofrecemos</h3>
-      <ul>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5DB2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Reactivos e insumos para histotecnia</li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5DB2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Mantenimiento preventivo y correctivo de equipos</li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5DB2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Instalación, calibración y capacitación</li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5DB2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Atención a entidades públicas y privadas</li>
-        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5DB2FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Despachos a Lima y provincias</li>
-      </ul>
+    <div class="hero-visual">
+      <img src="hero-alcoholes.png" alt="Alcohol etílico absoluto y rectificado SPONMED, botellas de 1 L" width="557" height="920">
     </div>
   </div>
 </div>
@@ -259,7 +264,7 @@
       <p>Insumos para cada etapa: fijación, procesamiento, inclusión, coloración y montaje.</p>
     </div>
     <div class="grid-prod">
-      <div class="prod"><span class="tag">Alcoholes</span><h4>Alcohol etílico</h4><p>Rectificado 96° G.L. y diluciones para deshidratación. Presentaciones de 1 L y bidón de 20 L.</p></div>
+      <div class="prod feat"><img src="card-alcoholes.jpg" alt="Alcohol etílico absoluto 99.9 % y rectificado 96° SPONMED" loading="lazy"><div class="txt"><span class="tag">Alcoholes · Marca SPONMED</span><h4>Alcohol etílico absoluto y rectificado</h4><p>Absoluto 99.9 % y rectificado 96° para deshidratación y procesamiento de tejidos. Presentaciones de 1 L y bidón de 20 L.</p></div></div>
       <div class="prod"><span class="tag">Material</span><h4>Material de histotecnia</h4><p>Cassettes, láminas, laminillas, cuchillas de micrótomo y más.</p></div>
       <div class="prod"><span class="tag">Inclusión</span><h4>Parafina histológica</h4><p>Parafina en pellets para inclusión de tejidos.</p></div>
       <div class="prod"><span class="tag">Coloración</span><h4>Hematoxilina y eosina</h4><p>Colorantes para la tinción de rutina H&amp;E.</p></div>
@@ -267,8 +272,8 @@
       <div class="prod"><span class="tag">Montaje</span><h4>Bálsamo de Canadá</h4><p>Medio de montaje para preparaciones permanentes.</p></div>
       <div class="prod"><span class="tag">Microscopía</span><h4>Aceite de inmersión</h4><p>Para objetivos de inmersión, presentación de 1 L.</p></div>
       <div class="prod"><span class="tag">Reactivos</span><h4>Agua destilada</h4><p>Para preparación de soluciones y lavados.</p></div>
+      <div class="prod more"><span class="tag">Catálogo</span><h4>Y más productos</h4><p>Esta es solo una muestra. <a href="#contacto">Consúltenos</a> por más productos y presentaciones.</p></div>
     </div>
-    <p class="note">Esta es solo una muestra de nuestro catálogo. <a href="#contacto">Consúltenos</a> por más productos y presentaciones.</p>
   </div>
 </section>
 
