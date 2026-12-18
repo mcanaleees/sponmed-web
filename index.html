@@ -142,6 +142,12 @@
   .sectors{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
 
   /* contacto */
+  .clientes{padding:72px 0}
+  .logos{display:flex;flex-wrap:wrap;gap:20px}
+  .logo-card{flex:0 1 260px;min-height:120px;border:1px solid var(--line);border-radius:18px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:22px;box-shadow:0 6px 18px rgba(6,59,142,.06)}
+  .logo-card img{max-height:70px;max-width:200px;width:auto}
+  .logo-card .ln{font-size:30px;font-weight:800;color:var(--navy);letter-spacing:.5px}
+  .logo-card .ls{font-size:13px;color:var(--muted);font-weight:600}
   .contact{background:var(--navy);color:#fff}
   .contact .head h2{color:#fff} .contact .head p{color:#C9DAF5} .contact .head .eyebrow{color:#9CC9FF}
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -181,6 +187,8 @@
   }
   @media (max-width:520px){
     .why{grid-template-columns:1fr}
+    .logo-card{flex:1 1 140px;min-height:100px;padding:16px}
+    .logo-card .ln{font-size:24px}
     .grid-prod{grid-template-columns:1fr 1fr;gap:10px}
     .prod{padding:14px;border-radius:14px}
     .prod.feat{grid-column:1/-1;grid-row:auto}
@@ -364,6 +372,20 @@
       <div><div class="n">02</div><h4>Respuesta rápida</h4><p>Cotizaciones ágiles y atención directa por WhatsApp y correo.</p></div>
       <div><div class="n">03</div><h4>Documentación en regla</h4><p>Fichas técnicas, hojas de seguridad, declaraciones juradas y autorización para la venta de alcohol.</p></div>
       <div><div class="n">04</div><h4>Logística propia</h4><p>Almacén y transporte propios para despachar a tiempo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section id="clientes" class="clientes">
+  <div class="wrap">
+    <div class="head" style="margin-bottom:32px">
+      <span class="eyebrow">Nuestros clientes</span>
+      <h2>Instituciones que confían en nosotros</h2>
+    </div>
+    <div class="logos">
+      <div class="logo-card" data-cliente="essalud"><span class="ln">EsSalud</span><span class="ls">Seguro Social de Salud</span></div>
+      <div class="logo-card" data-cliente="minsa"><span class="ln">MINSA</span><span class="ls">Ministerio de Salud</span></div>
     </div>
   </div>
 </section>
