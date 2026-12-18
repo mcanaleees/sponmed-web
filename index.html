@@ -116,12 +116,23 @@
   .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
   .checks{list-style:none;margin:0;padding:0;display:grid;gap:14px}
   .checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+  .checks li svg{flex-shrink:0}
   .checks li b{color:var(--navy)}
   .equip{display:flex;flex-wrap:wrap;gap:10px}
   .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;color:var(--navy)}
   .panel{background:linear-gradient(160deg,#EEF5FF,#fff);border:1px solid var(--line);border-radius:22px;padding:34px}
   .panel h3{margin:0 0 18px;color:var(--navy);font-size:18px}
 
+  .svc{background:linear-gradient(90deg,rgba(4,41,106,.9) 0%,rgba(4,41,106,.84) 42%,rgba(4,41,106,.25) 50%,rgba(4,41,106,0) 55%),url(servicio-collage.jpg) right center/cover no-repeat,var(--navy);color:#fff}
+  .svc .split{align-items:end;min-height:620px;grid-template-columns:minmax(0,500px) 1fr}
+  .svc .head h2{color:#fff} .svc .head p{color:#D6E4FA} .svc .head .eyebrow{color:#9CC9FF}
+  .svc .checks li b{color:#fff} .svc .checks svg{stroke:#5DB2FF}
+  .svc-panel{margin-top:28px;padding:22px 24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+  .svc-panel h3{color:#fff;font-size:16px;margin-bottom:14px}
+  .svc .chip{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);color:#fff;font-size:13px;padding:7px 13px}
+  .svc-side{display:flex;justify-content:flex-end;align-items:flex-end;height:100%}
+  .svc-fluke{display:none}
+  .svc-badge{background:rgba(2,26,69,.82);color:#fff;font-weight:700;font-size:13.5px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
   .why{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
   .why div{padding:6px 0}
   .why .n{font-size:34px;font-weight:800;color:var(--blue);line-height:1}
@@ -148,6 +159,11 @@
 
   @media (max-width:960px){
     .hero .wrap,.split{grid-template-columns:1fr}
+    .svc{background:linear-gradient(180deg,rgba(4,41,106,.94),rgba(4,41,106,.9)),url(servicio-collage.jpg) center/cover no-repeat,var(--navy)}
+    .svc .split{min-height:0;grid-template-columns:1fr}
+    .svc-side{flex-direction:column;align-items:stretch;gap:10px}
+    .svc-fluke{display:block;width:100%;border-radius:16px;border:1px solid rgba(255,255,255,.2)}
+    .svc-badge{align-self:flex-start}
     .hero{background:linear-gradient(180deg,rgba(4,41,106,.93) 0%,rgba(4,41,106,.86) 55%,rgba(6,59,142,.6) 100%),url(hero-productos.jpg) 72% bottom/auto 100% no-repeat,var(--navy)}
     .hero .wrap{min-height:0}
     .pillars,.cards{grid-template-columns:1fr}
@@ -296,7 +312,7 @@
 </section>
 
 <!-- SERVICIO TÉCNICO -->
-<section id="servicio">
+<section id="servicio" class="svc">
   <div class="wrap split">
     <div>
       <div class="head" style="margin-bottom:28px">
@@ -310,10 +326,9 @@
         <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Instalación y calibración</b> de equipos nuevos.</span></li>
         <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Capacitación</b> a nivel usuario y técnico.</span></li>
       </ul>
-    </div>
-    <div class="panel">
-      <h3>Equipos que atendemos</h3>
-      <div class="equip">
+      <div class="panel svc-panel">
+        <h3>Equipos que atendemos</h3>
+        <div class="equip">
         <span class="chip">Procesadores de tejidos</span>
         <span class="chip">Micrótomos</span>
         <span class="chip">Centrales de inclusión</span>
@@ -328,6 +343,11 @@
         <span class="chip">Impresoras de cassettes y láminas</span>
         <span class="chip">Escáneres de láminas</span>
       </div>
+    </div>
+    </div>
+    <div class="svc-side">
+      <img class="svc-fluke" src="servicio-fluke.jpg" alt="Multímetro digital Fluke 17B+ usado en mantenimiento" loading="lazy">
+      <span class="svc-badge">Medición con instrumentos de marca · Fluke 17B+</span>
     </div>
   </div>
 </section>
