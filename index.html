@@ -118,6 +118,13 @@
   .checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
   .checks li svg{flex-shrink:0}
   .checks li b{color:var(--navy)}
+  .equipo{align-items:start;gap:48px}
+  .equipo-media{position:relative}
+  .equipo-media video{display:block;width:100%;aspect-ratio:960/544;object-fit:cover;background:#E9EEF6;border-radius:18px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(6,59,142,.14)}
+  .equipo-badge{position:absolute;top:14px;left:14px;background:rgba(6,59,142,.9);color:#fff;font-weight:700;font-size:12.5px;padding:7px 13px;border-radius:999px;pointer-events:none}
+  .equipo-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
+  .equipo-checks{gap:12px;font-size:15px}
+  .equipo-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
   .equip{display:flex;flex-wrap:wrap;gap:10px}
   .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;color:var(--navy)}
   .panel{background:linear-gradient(160deg,#EEF5FF,#fff);border:1px solid var(--line);border-radius:22px;padding:34px}
@@ -232,6 +239,7 @@
       <ul>
         <li><a href="#nosotros">Nosotros</a></li>
         <li><a href="#productos">Productos</a></li>
+        <li><a href="#equipos">Equipos</a></li>
         <li><a href="#servicio">Servicio técnico</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
@@ -315,6 +323,42 @@
       <div class="prod"><span class="tag">Microscopía</span><h4>Aceite de inmersión</h4><p>Para objetivos de inmersión, presentación de 1 L.</p></div>
       <div class="prod"><span class="tag">Reactivos</span><h4>Agua destilada</h4><p>Para preparación de soluciones y lavados.</p></div>
       <div class="prod more"><span class="tag">Catálogo</span><h4>Y más productos</h4><p>Esta es solo una muestra. <a href="#contacto">Consúltenos</a> por más productos y presentaciones.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPOS -->
+<section id="equipos">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Equipos</span>
+      <h2>Procesador de tejidos automático KH-TC</h2>
+      <p>Procesador de tejidos de 12 recipientes para deshidratación, aclaramiento e infiltración en parafina, con operación inteligente y diseño ecológico.</p>
+    </div>
+    <div class="split equipo">
+      <div class="equipo-media">
+        <video controls playsinline preload="none" onplay="this.nextElementSibling.style.display='none'" poster="equipo-khtc.jpg" aria-label="Video del procesador de tejidos KH-TC">
+          <source src="equipo-khtc.mp4" type="video/mp4">
+        </video>
+        <span class="equipo-badge">Video en español · 30 s</span>
+      </div>
+      <div>
+        <span class="tag equipo-tag">Procesador de tejidos · Kuohai Medical</span>
+        <ul class="checks equipo-checks">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Sistema dual</b> de calentamiento, sensores y control: si uno falla, cambia automáticamente al otro.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>12 recipientes</b> de 2000 mL cada uno, con calentamiento total.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Temperatura regulable:</b> reactivos de 0 a 50 °C y parafina de 50 a 90 °C, de forma independiente.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Hasta 20 programas</b> configurables; cada tejido puede iniciar y terminar en cualquier recipiente.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Purificador de aire</b> con filtración por recirculación interna sellada que protege al operador.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Canastilla con agitación</b> y tiempo de escurrido configurables, evita el arrastre de reactivo entre recipientes.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Teclas inteligentes de respaldo:</b> las funciones principales siguen operando aunque falle la pantalla táctil.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>Alerta automática</b> al operador ante anomalías y transmisión suave, estable y sin ruido.</span></li>
+        </ul>
+        <div class="equipo-cta">
+          <a class="btn btn-primary" href="#contacto">Solicitar cotización</a>
+          <a class="btn btn-wa" href="https://wa.me/51937359062?text=Hola%20SPONMED%2C%20quisiera%20informaci%C3%B3n%20del%20procesador%20de%20tejidos%20KH-TC" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
