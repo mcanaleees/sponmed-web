@@ -119,6 +119,16 @@
   .checks li svg{flex-shrink:0}
   .checks li b{color:var(--navy)}
   .equipo{align-items:start;gap:48px}
+  .pedido-media video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#E9EEF6;border-radius:18px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(6,59,142,.14)}
+  .delivery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0 8px}
+  .dcard{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff;display:flex;flex-direction:column;gap:2px}
+  .dcard span{font-size:.85rem;color:#5b6b82;font-weight:600}
+  .dcard b{font-size:1.15rem;color:#063B8E}
+  .dcard small{color:#5b6b82}
+  .dcard.gratis{border-color:#25D366;background:#effcf4}
+  .dcard.gratis b{color:#128C4A}
+  .delivery-note{font-size:.9rem;color:#5b6b82;margin:4px 0 18px}
+  @media (max-width:520px){.delivery{grid-template-columns:1fr}}
   .equipo-media{position:relative}
   .equipo-media video{display:block;width:100%;aspect-ratio:960/544;object-fit:cover;background:#E9EEF6;border-radius:18px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(6,59,142,.14)}
   .equipo-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--blue);margin-bottom:16px}
@@ -255,6 +265,7 @@ window.addEventListener('load',hide);setTimeout(hide,3000);})();
       <ul>
         <li><a href="#nosotros">Nosotros</a></li>
         <li><a href="#productos">Productos</a></li>
+        <li><a href="#pedidos">Pedidos</a></li>
         <li><a href="#equipos">Equipos</a></li>
         <li><a href="#servicio">Servicio técnico</a></li>
         <li><a href="#contacto">Contacto</a></li>
@@ -339,6 +350,37 @@ window.addEventListener('load',hide);setTimeout(hide,3000);})();
       <div class="prod"><span class="tag">Microscopía</span><h4>Aceite de inmersión</h4><p>Para objetivos de inmersión, presentación de 1 L.</p></div>
       <div class="prod"><span class="tag">Reactivos</span><h4>Agua destilada</h4><p>Para preparación de soluciones y lavados.</p></div>
       <div class="prod more"><span class="tag">Catálogo</span><h4>Y más productos</h4><p>Esta es solo una muestra. <a href="#contacto">Consúltenos</a> por más productos y presentaciones.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO PEDIR -->
+<section id="pedidos">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Pedidos</span>
+      <h2>¿Cómo hacer tu pedido?</h2>
+      <p>Pide tus insumos por WhatsApp en tres pasos y recíbelos en tu laboratorio.</p>
+    </div>
+    <div class="split pedido">
+      <div class="pedido-media">
+        <video controls playsinline preload="none" poster="como-hacer-pedido.jpg" aria-label="Video: cómo hacer tu pedido en SPONMED">
+          <source src="como-hacer-pedido.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div>
+        <ul class="checks">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>1. Escríbenos por WhatsApp</b> al +51 937 359 062 con los productos y cantidades que necesitas.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>2. Recibe tu cotización</b> y confirma tu pedido.</span></li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A84E8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span><b>3. Procesamos tu pedido</b> y lo preparamos para el envío.</span></li>
+        </ul>
+        <div class="delivery">
+          <div class="dcard"><span>Compras menores a S/ 700</span><b>Delivery S/ 20 a S/ 25</b><small>según el destino</small></div>
+          <div class="dcard gratis"><span>Compras mayores a S/ 700</span><b>Delivery gratis</b><small>al día siguiente</small></div>
+        </div>
+        <p class="delivery-note">Delivery solo en Lima Metropolitana.</p>
+        <a class="btn btn-wa" href="https://wa.me/51937359062?text=Hola%20SPONMED%2C%20quisiera%20hacer%20un%20pedido" target="_blank" rel="noopener">Hacer mi pedido por WhatsApp</a>
+      </div>
     </div>
   </div>
 </section>
